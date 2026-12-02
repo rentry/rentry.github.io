@@ -3,6 +3,15 @@ list:
   - year: 2026
     books:
 
+      - title: "The Only Good Indians"
+        author: Stephen Graham Jones
+        link: https://en.wikipedia.org/wiki/The_Only_Good_Indians
+        image: https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1601545259i/52180399.jpg
+        description: "“Seamlessly blending classic horror and a dramatic narrative with sharp social commentary, <cite>The Only Good Indians</cite> follows four American Indian men after a disturbing event from their youth puts them in a desperate struggle for their lives. Tracked by an entity bent on revenge, these childhood friends are helpless as the culture and traditions they left behind catch up to them in a violent, vengeful way.”"
+        genre: [fiction, horror]
+        format: audiobook
+        completed: In progress
+
       - title: "George Orwell: Life and Legacy"
         author: Robert Colls
         link: https://www.goodreads.com/book/show/232294409-george-orwell
