@@ -11,6 +11,15 @@ list:
         genre: [philosophy]
         completed: Next
 
+      - title: "The Brothers McKay"
+        author: Craig Johnson
+        link: https://www.craigallenjohnson.com/the-brothers-mckay.htm
+        image: https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1763081750i/239960738.jpg
+        description: "“When Pepper McKay, one of the most hated men in Absaroka County, is found murdered on his ranch in Crazy Woman Canyon, suspects aren’t in short supply. But Sheriff Walt Longmire’s attention is on those who had gathered for a family meeting that evening, McKay’s very different sons: a smooth-talking charmer, a cosmopolitan journalist, a reclusive monk, and a half-Native ranch hand who keeps the place running. Each had a motive. Each claims he’s innocent.”"
+        genre: [fiction]
+        format: audiobook
+        completed: In progress     
+
       - title: "The Only Good Indians"
         author: Stephen Graham Jones
         link: https://en.wikipedia.org/wiki/The_Only_Good_Indians
