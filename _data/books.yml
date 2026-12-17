@@ -11,6 +11,23 @@ list:
         genre: [philosophy]
         completed: Next
 
+      - title: "Jim Bridger: Trailblazer of the American West"
+        author: Jerry Enzler
+        link: https://www.oupress.com/9780806168630/jim-bridger/
+        image: https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1619669130i/57889036.jpg
+        description: "“Even among iconic frontiersmen like John C. Frémont, Kit Carson, and Jedediah Smith, Jim Bridger stands out. A mountain man of the American West, straddling the fur trade era and the age of exploration, he lived the life legends are made of. His adventures are fit for remaking into the tall tales Bridger himself liked to tell. Here, in a biography that finally gives this outsize character his due, Jerry Enzler takes this frontiersman’s full measure for the first time—and tells a story that would do Jim Bridger proud.”"
+        genre: [history, biography]
+        completed: In progress
+
+      - title: "Days of Love and Rage: A Story of Ordinary People Forging a Revolution"
+        author: Anand Gopal
+        link: https://en.wikipedia.org/wiki/Days_of_Love_and_Rage
+        image: https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1756309667i/240716448.jpg
+        description: "“In 2011, in a northern Syrian city, a small group of men and women began a movement that overthrew one of the world’s most brutal dictatorships. For the next eighteen months, citizens of Manbij carried out one of the most remarkable experiments in democracy in modern times. <cite>Days of Love and Rage</cite> details the powerfully intimate narratives of men and women who led this struggle, and who experience the highs of camaraderie and the lows of a pair of best friends torn apart by political polarization, a mother who stands up to male dominance, a worker who risks everything for the dream of equality.”"
+        genre: [history, politics]
+        format: audiobook
+        completed: In progress        
+
       - title: "The Brothers McKay"
         author: Craig Johnson
         link: https://www.craigallenjohnson.com/the-brothers-mckay.htm
@@ -36,7 +53,7 @@ list:
         description: "“<cite>George Orwell: Life and Legacy</cite> is an intellectual biography which offers an authentic account of Orwell's life and work from his birth in the high noon of British imperialism in 1903, to his death on the eve of the Cold War in 1950―a life played out against a background of two world wars, the rise of communism, and the war-time pre-eminence of the United States. Yet no matter how alert he was to the world order, and no matter how guarded he was in his personal life, Orwell never shied away from the question of who he was, and the contradictions that entailed.”"
         genre: [biography]
         format: audiobook
-        completed: In progress
+        completed: 2026-12-17
 
       - title: "The Nightingale"
         author: Kristin Hannah
