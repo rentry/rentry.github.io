@@ -17,7 +17,7 @@ list:
         image: https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1619669130i/57889036.jpg
         description: "“Even among iconic frontiersmen like John C. Frémont, Kit Carson, and Jedediah Smith, Jim Bridger stands out. A mountain man of the American West, straddling the fur trade era and the age of exploration, he lived the life legends are made of. His adventures are fit for remaking into the tall tales Bridger himself liked to tell. Here, in a biography that finally gives this outsize character his due, Jerry Enzler takes this frontiersman’s full measure for the first time—and tells a story that would do Jim Bridger proud.”"
         genre: [history, biography]
-        completed: In progress
+        completed: 2026-12-23
 
       - title: "Days of Love and Rage: A Story of Ordinary People Forging a Revolution"
         author: Anand Gopal
@@ -26,7 +26,7 @@ list:
         description: "“In 2011, in a northern Syrian city, a small group of men and women began a movement that overthrew one of the world’s most brutal dictatorships. For the next eighteen months, citizens of Manbij carried out one of the most remarkable experiments in democracy in modern times. <cite>Days of Love and Rage</cite> details the powerfully intimate narratives of men and women who led this struggle, and who experience the highs of camaraderie and the lows of a pair of best friends torn apart by political polarization, a mother who stands up to male dominance, a worker who risks everything for the dream of equality.”"
         genre: [history, politics]
         format: audiobook
-        completed: In progress        
+        completed: In progress      
 
       - title: "The Brothers McKay"
         author: Craig Johnson
