@@ -11,6 +11,14 @@ list:
         genre: [philosophy]
         completed: Next
 
+      - title: "The Ministry of Ungentlemanly Warfare: How Churchill's Secret Warriors Set Europe Ablaze and Gave Birth to Modern Black Ops"
+        author: Damien Lewis
+        link: https://goodreads.com/book/show/25435229-the-ministry-of-ungentlemanly-warfare
+        image: https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1433822027i/25435229.jpg
+        description: "“When France fell to the Nazis in the winter of 1939, Prime Minister Winston Churchill declared that Britain would resist the advance of the German army—alone if necessary. To help defeat the seemingly unstoppable German war machine, Churchill called for the swift and secret development of a very special kind of military unit, the likes of which the world had never seen. Churchill commanded the Special Operations Executive (SOE) to recruit a team of survivalists, free-thinkers, misfits, and outright criminals—men with a wide variety of skill sets that together would enable them to operate purely on their own initiative deep behind enemy lines. And because they would flout the rules of war, these men were to be the SOE's first 'deniable' operatives, and the first to be truly 'licensed to kill.'”"
+        genre: [history, military]
+        completed: In progress
+
       - title: "Jim Bridger: Trailblazer of the American West"
         author: Jerry Enzler
         link: https://www.oupress.com/9780806168630/jim-bridger/
